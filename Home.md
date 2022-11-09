@@ -1,3 +1,5 @@
-Welcome to the my-forex wiki!
+Welcome to the forex-rate wiki!
 
-This is a testing. Currently I don't know What wiki used for 😄 .
+This is wiki about forex-rate project.
+
+Forex Rate is just an app that show exchange rates from Central Bank of Myanmar.
